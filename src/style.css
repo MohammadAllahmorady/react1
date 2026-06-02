@@ -1,0 +1,45 @@
+body{
+  margin: 0;
+  padding: 0;
+}
+.main{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: black;
+  color: aqua;
+}
+
+.timer{
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  box-shadow: 0 0 20px rgb(126, 228, 253);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  background-color: black;
+  color: chocolate;
+}
+
+button{
+  border-radius: 50%;
+  height: 100px;
+  width: 100px;
+  margin-left: 10px;
+  transition: all .8s;
+}
+
+button:hover{
+  transform: scale(1.1);
+  letter-spacing:5px;
+}
+button:nth-child(3){
+  background-color: brown;
+}
+button:nth-child(2){
+  background-color: green;
+}
