@@ -23,6 +23,11 @@ body{
   display: flex;
   background-color: black;
   color: chocolate;
+  transition: all .5s;
+}
+
+.timer:hover{
+  box-shadow: 0 0 10px rgb(126, 228, 253);
 }
 
 button{
